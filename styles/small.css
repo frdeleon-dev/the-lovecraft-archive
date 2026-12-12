@@ -1,0 +1,46 @@
+.button-menu {
+    display: inline-flex;
+    width: 2rem;
+    height: 2rem;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border-radius: 0.5rem;
+    border: 2px solid green;
+    cursor: pointer;
+}
+
+.button-lines {
+    position: relative;
+    width: 1.35rem;
+    height: 2px;
+    background-color: green;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.button-lines::before {
+    top: -6px;
+}
+
+.button-lines::after {
+    top: 6px;
+}
+
+.button-lines::before,
+.button-lines::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 1.35rem;
+    height: 2px;
+    background-color: red;
+    transition: transform 0.2s ease, top 0.2s ease;
+}
+
+.nav-menu {
+    display: none;
+}
+
+.nav-menu .open {
+    display: block;
+}
