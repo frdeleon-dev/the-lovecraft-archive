@@ -1,46 +1,101 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/*Header*/
+header {
+    display: flex;
+    position: relative;
+}
+
+
+/*Menu*/
 .button-menu {
     display: inline-flex;
-    width: 2rem;
-    height: 2rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-left: auto;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     background-color: transparent;
     border-radius: 0.5rem;
     border: 2px solid green;
     cursor: pointer;
+    
 }
-
 .button-lines {
+    display: block;
     position: relative;
-    width: 1.35rem;
+    width: 100%;
     height: 2px;
     background-color: green;
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
-
 .button-lines::before {
-    top: -6px;
+    top: -7px;
 }
-
 .button-lines::after {
-    top: 6px;
+    top: 8px;
 }
-
 .button-lines::before,
 .button-lines::after {
     content: "";
     position: absolute;
     left: 0;
-    width: 1.35rem;
+    width: 100%;
     height: 2px;
-    background-color: red;
+    background-color: green;
     transition: transform 0.2s ease, top 0.2s ease;
+}
+
+.button-menu.open .button-lines {
+    background-color: transparent;
+    
+}
+
+.button-menu.open .button-lines::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.button-menu.open .button-lines::after {
+    top: 0;
+    transform: rotate(-45deg);
 }
 
 .nav-menu {
     display: none;
-}
+    width: 100%;
+    text-align: center;
 
-.nav-menu .open {
+}
+.nav-menu.open {
     display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    
+}
+.nav-list,
+.nav-list ul
+{
+    list-style: none;
+    
+    margin: 0.5rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+.nav-link {
+    display: block;
+    padding: 0.35rem 0.85rem;
+    text-decoration: none;
+    font-size: 0.95rem;
+    border-radius: 5px;
+    border: 3px black solid;
+    color: black;
+    background-color: rgb(185, 185, 185);
 }
