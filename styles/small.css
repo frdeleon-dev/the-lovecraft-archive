@@ -110,12 +110,15 @@ section img {
     flex-grow: 1;
     object-fit: cover;
     opacity: .8;
-    transition: 1.5 ease;
+    transition: flex-grow 0.5s ease-in-out,
+        opacity 0.8s ease-in-out,
+        filter 0.8s ease-in-out;
 }
 
 section img:hover {
     cursor: crosshair;
-    width: 300px;
+    flex-grow: 8;
+    /*width: 300px;*/
     opacity: 1;
     filter: contrast(120%);
 }
