@@ -7,7 +7,14 @@
     <meta name="description" content="">
     <meta name="author" content="Francisco De Leon">
     <title>Home | The Lovecarft archive</title>
+
     <link rel="icon" href="" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/large.css">
@@ -23,57 +30,60 @@
 
 <body>
     <header>
-        <div class="logo-container"></div>
-        <button type="button" id="button-menu" class="button-menu" aria-label="Toggle navigation menu"
-            aria-expanded="false" aria-controls="nav-menu">
-            <span class="button-lines" aria-hidden="true"></span>
-        </button>
-        <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
-            <ul class="nav-list">
-                <li><a href="index.html" class="nav-link active" aria-current="page">HOME</a>
-                    <ul class="sub-menu">
-                        <li><a href="welcome.html" class="nav-link">welcome</a></li>
-                        <li><a href="featured-stories.html" class="nav-link">Featured Stories</a></li>
-                        <li><a href="featured-creature.html" class="nav-link">Featured Creature</a></li>
-                        <li><a href="featured-location.html" class="nav-link">Featured Location</a></li>
-                        <li><a href="quick-links.html" class="nav-link">Quick Links</a></li>
-                    </ul>
-                </li>
-                <li><a href="library.html" class="nav-link">LIBRARY</a>
-                    <ul class="sub-menu">
-                        <li><a href="all-stories.html" class="nav-link">All Stories</a></li>
-                        <li><a href="cthulhu-mythos.html" class="nav-link">Cthulhu Mythos</a></li>
-                        <li><a href="dream-cycle.html" class="nav-link">Dream Cycle</a></li>
-                        <li><a href="cosmic-horror.html" class="nav-link">Cosmic Horror</a></li>
-                    </ul>
-                </li>
-                <li><a href="encyclopedia.html" class="nav-link">ENCYCLOPEDIA</a>
-                    <ul class="sub-menu">
-                        <li><a href="bestiary.html" class="nav-link">Bestiary</a></li>
-                        <li><a href="characters.html" class="nav-link">Characters</a></li>
-                        <li><a href="concepts.html" class="nav-link">Concepts</a></li>
-                    </ul>
-                </li>
-                <li><a href="atlas.html" class="nav-link">ATLAS</a>
-                    <ul class="sub-menu">
-                        <li><a href="arkham.html" class="nav-link">Arkham</a></li>
-                        <li><a href="innsmouth.html" class="nav-link">Innsmouth</a></li>
-                        <li><a href="dunwich.html" class="nav-link">Dunwich</a></li>
-                        <li><a href="kingsport.html" class="nav-link">Kingsport</a></li>
-                        <li><a href="rlyeh.html" class="nav-link">R'lyeh</a></li>
-                    </ul>
-                </li>
-                <li><a href="gallery.html" class="nav-link">GALLERY</a>
-                    <ul class="sub-menu">
-                        <li><a href="creatures.html" class="nav-link">Creatures</a></li>
-                        <li><a href="locations.html" class="nav-link">Locations</a></li>
-                        <li><a href="stories.html" class="nav-link">Stories</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </nav>
+        <div class="header-container">
+            <div class="logo-container"></div>
+            <button type="button" id="button-menu" class="button-menu" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="nav-menu">
+                <span class="button-lines" aria-hidden="true"></span>
+            </button>
+            <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">HOME</a>
+                        <ul class="sub-menu">
+                            <li><a href="welcome.html" class="nav-link">welcome</a></li>
+                            <li><a href="featured-stories.html" class="nav-link">Featured Stories</a></li>
+                            <li><a href="featured-creature.html" class="nav-link">Featured Creature</a></li>
+                            <li><a href="featured-location.html" class="nav-link">Featured Location</a></li>
+                            <li><a href="quick-links.html" class="nav-link">Quick Links</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="library.html" class="nav-link">LIBRARY</a>
+                        <ul class="sub-menu">
+                            <li><a href="all-stories.html" class="nav-link">All Stories</a></li>
+                            <li><a href="cthulhu-mythos.html" class="nav-link">Cthulhu Mythos</a></li>
+                            <li><a href="dream-cycle.html" class="nav-link">Dream Cycle</a></li>
+                            <li><a href="cosmic-horror.html" class="nav-link">Cosmic Horror</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="encyclopedia.html" class="nav-link">ENCYCLOPEDIA</a>
+                        <ul class="sub-menu">
+                            <li><a href="bestiary.html" class="nav-link">Bestiary</a></li>
+                            <li><a href="characters.html" class="nav-link">Characters</a></li>
+                            <li><a href="concepts.html" class="nav-link">Concepts</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="atlas.html" class="nav-link">ATLAS</a>
+                        <ul class="sub-menu">
+                            <li><a href="arkham.html" class="nav-link">Arkham</a></li>
+                            <li><a href="innsmouth.html" class="nav-link">Innsmouth</a></li>
+                            <li><a href="dunwich.html" class="nav-link">Dunwich</a></li>
+                            <li><a href="kingsport.html" class="nav-link">Kingsport</a></li>
+                            <li><a href="rlyeh.html" class="nav-link">R'lyeh</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gallery.html" class="nav-link">GALLERY</a>
+                        <ul class="sub-menu">
+                            <li><a href="creatures.html" class="nav-link">Creatures</a></li>
+                            <li><a href="locations.html" class="nav-link">Locations</a></li>
+                            <li><a href="stories.html" class="nav-link">Stories</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
     <main>
+        <!-- prueba de banner movil
         <section>
             <img src="images/foto1.png" alt="">
             <img src="images/foto2.png" alt="">
@@ -81,7 +91,21 @@
             <img src="images/foto4.png" alt="">
             <img src="images/foto5.png" alt="">
         </section>
-
+        -->
+        <div class="hero-main">
+            <div class="hero-image">
+                <img src="images/hero-horror_cosmic.webp" alt="Cosmic horror">
+                <picture></picture>
+            </div>
+            <div class="hero-text">
+                <h1>The<br><strong>H. P. Lovecraft</strong><br>Archive</h1>
+                <p>Stories, literary cycles, bestiaries, and maps gathered <br>in a dedicated archive of H.P. Lovecraft’s work.</p>
+            </div>
+        </div>
+        <section class="featured-stories"></section>
+        <section class="featured-creature"></section>
+        <section class="featured-location"></section>
+        
     </main>
     <dialog></dialog>
     <footer></footer>
