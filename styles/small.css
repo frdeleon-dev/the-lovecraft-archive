@@ -61,6 +61,7 @@ header {
 
     border-bottom: 3px solid var(--color-accent-amber);
     position: relative;
+    z-index: 10;
 }
 
 .header-container {
@@ -72,6 +73,7 @@ header {
     padding: 0.85rem 1rem;
     max-width: 1200px;
     margin: 0 auto;
+    
 }
 
 /* ==========================
