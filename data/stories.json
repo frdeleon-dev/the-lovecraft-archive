@@ -1,0 +1,90 @@
+[
+    {
+        "id": "the-call-of-cthulhu",
+        "title": "The Call of Cthulhu",
+        "yearWritten": 1926,
+        "yearPublished": 1928,
+        "category": "Cthulhu Mythos",
+        "type": "Short Story",
+        "description": "An investigation into mysterious cults, ancient artifacts, and a terrifying cosmic entity known as Cthulhu.",
+        "image": "images/stories/the-call-of-cthulhu.webp",
+        "featured": true
+    },
+    {
+        "id": "at-the-mountains-of-madness",
+        "title": "At the Mountains of Madness",
+        "yearWritten": 1931,
+        "yearPublished": 1936,
+        "category": "Cthulhu Mythos",
+        "type": "Novella",
+        "description": "An Antarctic expedition discovers the ruins of an ancient civilization and horrifying secrets about Earth's distant past.",
+        "image": "images/stories/at-the-mountains-of-madness.webp",
+        "featured": true
+    },
+    {
+        "id": "the-shadow-over-innsmouth",
+        "title": "The Shadow over Innsmouth",
+        "yearWritten": 1931,
+        "yearPublished": 1936,
+        "category": "Cthulhu Mythos",
+        "type": "Novella",
+        "description": "A young traveler visits the decaying coastal town of Innsmouth and uncovers disturbing secrets about its inhabitants.",
+        "image": "images/stories/the-shadow-over-innsmouth.webp",
+        "featured": true
+    },
+    {
+        "id": "the-dunwich-horror",
+        "title": "The Dunwich Horror",
+        "yearWritten": 1928,
+        "yearPublished": 1929,
+        "category": "Cthulhu Mythos",
+        "type": "Short Story",
+        "description": "Strange events in the isolated village of Dunwich reveal a family's connection to forbidden knowledge and supernatural forces.",
+        "image": "images/stories/the-dunwich-horror.webp",
+        "featured": false
+    },
+    {
+        "id": "the-colour-out-of-space",
+        "title": "The Colour Out of Space",
+        "yearWritten": 1927,
+        "yearPublished": 1927,
+        "category": "Cosmic Horror",
+        "type": "Short Story",
+        "description": "A mysterious meteorite brings an unknown force to a rural farm, slowly transforming the surrounding land and its inhabitants.",
+        "image": "images/stories/the-colour-out-of-space.webp",
+        "featured": false
+    },
+    {
+        "id": "the-dream-quest-of-unknown-kadath",
+        "title": "The Dream-Quest of Unknown Kadath",
+        "yearWritten": 1927,
+        "yearPublished": 1943,
+        "category": "Dream Cycle",
+        "type": "Novella",
+        "description": "Randolph Carter journeys through the mysterious Dreamlands in search of a magnificent city that appears in his dreams.",
+        "image": "images/stories/the-dream-quest-of-unknown-kadath.webp",
+        "featured": false
+    },
+    {
+        "id": "the-whisperer-in-darkness",
+        "title": "The Whisperer in Darkness",
+        "yearWritten": 1930,
+        "yearPublished": 1931,
+        "category": "Cthulhu Mythos",
+        "type": "Novella",
+        "description": "A scholar investigating strange reports from Vermont discovers evidence of extraterrestrial beings hiding in remote mountains.",
+        "image": "images/stories/the-whisperer-in-darkness.webp",
+        "featured": false
+    },
+    {
+        "id": "the-shadow-out-of-time",
+        "title": "The Shadow Out of Time",
+        "yearWritten": 1935,
+        "yearPublished": 1936,
+        "category": "Cosmic Horror",
+        "type": "Novella",
+        "description": "A professor experiences mysterious memory loss and visions that suggest his consciousness has traveled across time.",
+        "image": "images/stories/the-shadow-out-of-time.webp",
+        "featured": false
+    }
+]
