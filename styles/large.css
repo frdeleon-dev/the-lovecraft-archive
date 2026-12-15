@@ -113,6 +113,14 @@
     .nav-list>li>.nav-link.active::after {
         transform: translateX(-50%) scaleX(1);
     }
+    .logo-container{
+        position: relative;
+    }
+        .logo-container img{
+            position: absolute;
+            top: -25px;
+            left: 45px;
+        }
 
     /* ==========================
        HERO
