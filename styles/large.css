@@ -126,6 +126,13 @@
        HERO
     ========================== */
 
+    .hero-image::before {
+ 
+    
+    top: -40px;
+
+}
+
     .hero-text {
         align-items: flex-start;
 

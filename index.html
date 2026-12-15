@@ -96,19 +96,26 @@
         -->
         <div class="hero-main">
             <div class="hero-image">
-                <img src="images/hero-horror_cosmic-gtp.webp" alt="Cosmic horror">
-            
+                <!--<img src="images/hero-horror_cosmic-gtp.webp" alt="Cosmic horror">-->
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="images/hero-horror_cosmic-gtp.webp">
+                    <source media="(min-width: 600px)" srcset="images/hero-horror_cosmic-gtp.webp">
+                    <img src="images/hero-horror_cosmic-gtp-movil.webp"
+                        alt="Cosmic horror landscape" 
+                        width="1200" height="675" fetchpriority="high">
+                </picture>
             </div>
             <div class="hero-text">
                 <h1>The H. P. Lovecraft</strong><br> <strong>Archive</strong></h1>
-                <p>Stories, literary cycles, bestiaries, and maps gathered <br>in a dedicated archive of H.P. Lovecraft’s work.</p>
+                <p>Stories, literary cycles, bestiaries, and maps gathered <br>in a dedicated archive of H.P.
+                    Lovecraft’s work.</p>
             </div>
-            
+
         </div>
         <section class="featured-stories"></section>
         <section class="featured-creature"></section>
         <section class="featured-location"></section>
-        
+
     </main>
     <dialog></dialog>
     <footer></footer>
