@@ -1,6 +1,327 @@
 /* ==========================
    RESET
 ========================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ==========================
+   ROOT
+========================== */
+
+:root {
+    --color-primary: #C69214;
+    --color-secondary: #C47E1E;
+    --colo-contrast: #d4c7a1;
+    --color-bg-page: #000000;
+    --color-border: #D6D1C4;
+
+    /*--color-nav-back: rgba(5, 22, 0, 0.63);*/
+    --color-nav-back: rgba(5, 22, 0, 0.63);
+
+    --font-heading: "Cinzel", serif;
+    --font-body: "Cormorant Garamond", serif;
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --shadow-card: 0 2px 8px rgba(34, 38, 33, 0.08);
+}
+
+/* ==========================
+   BASE
+========================== */
+
+body {
+    background-color: var(--color-bg-page);
+    margin: 0;
+    padding: 0;
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+
+    color: var(--color-primary);
+
+    overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--colo-contrast);
+
+    line-height: 1.25;
+    margin-top: 0;
+}
+
+/*
+main {
+    margin: 0 auto;
+}
+*/
+
+/* ==========================
+   HEADER
+========================== */
+
+header {
+    border-bottom: 3px solid var(--color-accent-amber);
+    position: relative;
+    z-index: 10;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 0.75rem;
+
+    padding: 0.85rem 1rem;
+
+    max-width: 1200px;
+    margin: 0 auto;
+       /* background: linear-gradient(to right,
+                    rgba(5, 22, 0, 0),
+                    rgba(5, 22, 0, 0.4) 15%,
+                    rgba(5, 22, 0, 0.75) 50%,
+                    rgba(5, 22, 0, 0.4) 85%,
+                    rgba(5, 22, 0, 0));
+        
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);*/
+}
+
+/* ==========================
+   MOBILE MENU BUTTON
+========================== */
+
+.button-menu {
+    display: inline-flex;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    margin-left: auto;
+
+    justify-content: center;
+    align-items: center;
+
+    background: transparent;
+
+    border: 2px solid green;
+    border-radius: 0.5rem;
+
+    cursor: pointer;
+}
+
+.button-lines {
+    display: block;
+
+    position: relative;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: red;
+
+    transition: transform .2s ease,
+        background-color .2s ease;
+}
+
+.button-lines::before,
+.button-lines::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: red;
+
+    transition:
+        transform .2s ease,
+        top .2s ease;
+}
+
+.button-lines::before {
+    top: -7px;
+}
+
+.button-lines::after {
+    top: 7px;
+}
+
+/* estado abierto */
+
+.button-menu.open .button-lines {
+    background-color: transparent;
+}
+
+.button-menu.open .button-lines::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.button-menu.open .button-lines::after {
+    top: 0;
+    transform: rotate(-45deg);
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+.nav-menu {
+    display: none;
+
+    width: 100%;
+    text-align: center;
+
+
+
+    padding: 0 1rem;
+    
+    
+}
+
+.nav-menu.open {
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+
+    margin: .5rem 0 0;
+    padding: 0;
+    
+}
+
+.nav-list li {
+    width: 100%;
+    
+}
+
+.nav-link {
+    display: block;
+
+    padding: .75rem 1rem;
+
+    text-decoration: none;
+
+    font-size: .9rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    color: var(--colo-contrast);
+
+    border-radius: 5px;
+    
+}
+
+.nav-link.active {
+    color: var(--color-primary);
+}
+
+.sub-menu {
+    display: none;
+
+    list-style: none;
+
+    margin: 0;
+    padding-left: 1rem;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero-main {
+    position: relative;
+    top: 70px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-image {
+    position: relative;
+    margin: auto;
+    
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+
+    object-fit: cover;
+
+    transform: scale(120%);
+}
+
+.hero-image::before {
+    content: "";
+    position: absolute;
+    
+    top: -40px;
+    left: 0;
+    right: 0;
+
+    height: 120px;
+
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 1),
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0));
+
+    z-index: 1;
+    pointer-events: none;
+    transform: scale(120%);
+}
+
+.hero-text {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 1rem;
+
+    text-align: center;
+
+    color: white;
+
+    text-shadow: 3px 3px 5px #000;
+    z-index: 2;
+}
+
+.hero-text h1 {
+    font-size: clamp(2rem, 5vw, 4.5rem);
+}
+
+.hero-text p {
+    max-width: 700px;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+/* ==========================
+   RESET
+========================== *//*
 *,
 *::before,
 *::after {
@@ -9,14 +330,15 @@
 
 /*===========================
 Root
-============================*/
+============================*//*
 :root {
     --color-primary: #C69214;
     --color-secondary: #C47E1E;
     --colo-contrast: #d4c7a1;
     --color-bg-page: #000000;
     --color-border: #D6D1C4;
-
+    /*--color-nav-back: rgba(5, 22, 0, 0.63);*//*
+    --color-nav-back: rgba(5, 22, 0, 0.63);
     --font-heading: "Cinzel", serif;
     --font-body: "Cormorant Garamond", serif;
 
@@ -56,7 +378,7 @@ main {
 
 /* ==========================
    HEADER
-========================== */
+========================== *//*
 header {
 
     border-bottom: 3px solid var(--color-accent-amber);
@@ -78,7 +400,7 @@ header {
 
 /* ==========================
    MENU BUTTON
-========================== */
+========================== *//*
 .button-menu {
     display: inline-flex;
     width: 2.5rem;
@@ -122,7 +444,7 @@ header {
     top: 7px;
 }
 
-/* Estado abierto */
+/* Estado abierto *//*
 .button-menu.open .button-lines {
     background-color: transparent;
 }
@@ -139,11 +461,21 @@ header {
 
 /* ==========================
    NAVIGATION
-========================== */
+========================== *//*
 .nav-menu {
     display: none;
     width: 100%;
     text-align: center;
+    background: linear-gradient(to right,
+                rgba(5, 22, 0, 0),
+                rgba(5, 22, 0, 0.4) 15%,
+                rgba(5, 22, 0, 0.75) 50%,
+                rgba(5, 22, 0, 0.4) 85%,
+                rgba(5, 22, 0, 0));
+    
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        padding: 0 1rem;
 }
 
 .nav-menu.open {
@@ -170,7 +502,7 @@ header {
     text-decoration: none;
     font-size: 0.95rem;
     border-radius: 5px;
-    /*background-color: rgb(185, 185, 185);*/
+    
     color: var(--colo-contrast);
     letter-spacing: 1px;
     font-weight: 700;
@@ -183,7 +515,7 @@ header {
     color: var(--color-primary);
 }
 
-/* Submenús ocultos en móvil */
+/* Submenús ocultos en móvil *//*
 .sub-menu {
     display: none;
     list-style: none;
@@ -215,34 +547,34 @@ section img:hover {
     filter: contrast(120%);
 }*/
 
-/*Hero section*/
+/*Hero section*//*
 .hero-main {
     position: relative;
+    top: -75px;
     align-items: center;
     margin: 0 auto;
     max-width: 1200px;
-    display: grid;
-    display: grid;
+    /*display: grid;
     grid-template-columns: 350px 1fr;
-    gap: 20px;
+    gap: 20px;*//*
 }
 
 
 .hero-image {
-    /*osition: ;*/
+    /*osition: ;*//*
     margin: auto;
     
     
-    overflow: hidden;
+    /*overflow: hidden;*//*
 }
 
 .hero-image img {
    
-    /*width: auto;
-    height: auto;*/
+    width: 100%;
+    height: auto;
     object-fit: cover;
     transform: scale(120%);
-    /*transform: translateY(-10%);*/
+    
     
 }
 /*
@@ -257,23 +589,40 @@ section img:hover {
             rgba(0, 0, 0, .6) 30%,
             rgba(0, 0, 0, .2) 60%,
             rgba(0, 0, 0, 0) 100%);
-}*/
+}*//*
 
 .hero-text{
-    /*position: absolute;*/
-    top: 6rem;
-    display: block;
-    left: 5;
+    position: absolute;
+    inset: 0;
+    top: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: min(50%, 700px);
+    padding-left: 5vw;
+    text-align: left;
+    /*align-items: center;
+    text-align: center;
+    padding: 1rem;
+    color: white;
+    text-shadow: 3px 3px 5px #000;
+    /*
+    left: 15;
     margin-left: 5rem;
-    /*transform: translateX(-50%);*/
+    transform: translateX(50%);
     text-align: center;
     text-shadow: 3px 3px 5px #000000;
-    font-size: 1rem;
+    font-size: 1.3rem;*//*
     
 }
 
-.hero-text p {
-    top: 5px;
-    margin-top: -20px;
-    font-weight: 700;
+.hero-text h1 {
+    font-size: clamp(2rem, 5vw, 4.5rem);
 }
+
+.hero-text p {
+    margin-top: -10%;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    max-width: 700px;
+    
+}*/
