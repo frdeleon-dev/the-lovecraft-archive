@@ -220,17 +220,30 @@ section img:hover {
     position: relative;
     align-items: center;
     margin: 0 auto;
-
+    max-width: 1200px;
+    display: grid;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 20px;
 }
 
+
 .hero-image {
-    position: relative;
+    /*osition: ;*/
+    margin: auto;
+    
+    
+    overflow: hidden;
 }
 
 .hero-image img {
-    display: block;
-    width: 100%;
-    height: auto;
+   
+    /*width: auto;
+    height: auto;*/
+    object-fit: cover;
+    transform: scale(120%);
+    /*transform: translateY(-10%);*/
+    
 }
 /*
 .hero-main::after {
@@ -247,7 +260,7 @@ section img:hover {
 }*/
 
 .hero-text{
-    position: absolute;
+    /*position: absolute;*/
     top: 6rem;
     display: block;
     left: 5;
