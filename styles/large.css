@@ -143,16 +143,23 @@
         padding-left: 5vw;
     }
     /*ALL STORIES PAGE*/
-#all-stories-container {
+#all-stories-container,
+#featured-stories-container {
         grid-template-columns: repeat(2, 1fr);
     }
+        .featured-creatures-container {
+            height: 500px;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+        }
 }
 
 
 /*LARGER THAN 1100PX */
 @media (min-width: 1100px) {
 
-    #all-stories-container {
+    #all-stories-container,
+    #featured-stories-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 

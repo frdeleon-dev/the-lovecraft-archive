@@ -7,7 +7,7 @@
         "category": "Cthulhu Mythos",
         "type": "Short Story",
         "description": "An investigation into mysterious cults, ancient artifacts, and a terrifying cosmic entity known as Cthulhu.",
-        "image": "images/stories/the-call-of-cthulhu.webp",
+        "image": "images/the-call-of-cthulhu.webp",
         "epub": "books/the-call-of-cthulhu.epub",
         "featured": true
     },
@@ -19,7 +19,7 @@
         "category": "Cthulhu Mythos",
         "type": "Novella",
         "description": "An Antarctic expedition discovers the ruins of an ancient civilization and horrifying secrets about Earth's distant past.",
-        "image": "images/stories/at-the-mountains-of-madness.webp",
+        "image": "images/at-the-mountains-of-madness.webp",
         "featured": true
     },
     {
@@ -30,7 +30,7 @@
         "category": "Cthulhu Mythos",
         "type": "Novella",
         "description": "A young traveler visits the decaying coastal town of Innsmouth and uncovers disturbing secrets about its inhabitants.",
-        "image": "images/stories/the-shadow-over-innsmouth.webp",
+        "image": "images/the-shadow-over-innsmouth.webp",
         "featured": true
     },
     {
@@ -41,7 +41,7 @@
         "category": "Cthulhu Mythos",
         "type": "Short Story",
         "description": "Strange events in the isolated village of Dunwich reveal a family's connection to forbidden knowledge and supernatural forces.",
-        "image": "images/stories/the-dunwich-horror.webp",
+        "image": "images/the-dunwich-horror.webp",
         "featured": false
     },
     {
