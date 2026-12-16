@@ -8,6 +8,7 @@
         "type": "Short Story",
         "description": "An investigation into mysterious cults, ancient artifacts, and a terrifying cosmic entity known as Cthulhu.",
         "image": "images/stories/the-call-of-cthulhu.webp",
+        "epub": "books/the-call-of-cthulhu.epub",
         "featured": true
     },
     {
