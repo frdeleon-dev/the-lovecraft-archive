@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="Francisco De Leon">
+    <title>Home | The Lovecarft archive</title>
+
+    <link rel="icon" href="" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <!-- EPUB READER LIBRARIES -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/epubjs@0.3.93/dist/epub.min.js"></script>
+
+<!-- OUR JAVASCRIPT -->
+
+<script type="module" src="script/main.js"></script>
+    <script type="module" src="script/main.js"></script>
+
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="">
+    <meta property="og:url" contecnt="">
+
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="images/emblema-cosmico-2.png" alt="Logo" height="100px">
+            </div>
+            <button type="button" id="button-menu" class="button-menu" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="nav-menu">
+                <span class="button-lines" aria-hidden="true"></span>
+            </button>
+            <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">HOME</a>
+                        <ul class="sub-menu">
+                            <li><a href="featured-creature.html" class="nav-link">Creatures</a></li>
+                            <li><a href="featured-location.html" class="nav-link">Locations</a></li>
+                            <li><a href="quick-links.html" class="nav-link">Links</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="library.html" class="nav-link active" aria-current="page">LIBRARY</a>
+                        <ul class="sub-menu">
+                            <li><a href="all-stories.html" class="nav-link">All Stories</a></li>
+                            <li><a href="cthulhu-mythos.html" class="nav-link">Cthulhu Mythos</a></li>
+                            <li><a href="dream-cycle.html" class="nav-link">Dream Cycle</a></li>
+                            <li><a href="cosmic-horror.html" class="nav-link">Cosmic Horror</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="encyclopedia.html" class="nav-link">ENCYCLOPEDIA</a>
+                        <ul class="sub-menu">
+                            <li><a href="bestiary.html" class="nav-link">Bestiary</a></li>
+                            <li><a href="characters.html" class="nav-link">Characters</a></li>
+                            <li><a href="concepts.html" class="nav-link">Concepts</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="atlas.html" class="nav-link">ATLAS</a>
+                        <ul class="sub-menu">
+                            <li><a href="arkham.html" class="nav-link">Arkham</a></li>
+                            <li><a href="innsmouth.html" class="nav-link">Innsmouth</a></li>
+                            <li><a href="dunwich.html" class="nav-link">Dunwich</a></li>
+                            <li><a href="kingsport.html" class="nav-link">Kingsport</a></li>
+                            <li><a href="rlyeh.html" class="nav-link">R'lyeh</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gallery.html" class="nav-link">GALLERY</a>
+                        <ul class="sub-menu">
+                            <li><a href="creatures.html" class="nav-link">Creatures</a></li>
+                            <li><a href="locations.html" class="nav-link">Locations</a></li>
+                            <li><a href="stories.html" class="nav-link">Stories</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<main class="story-detail-page">
+
+    <!-- STORY HEADER -->
+
+    <section class="story-header">
+
+        <div class="story-header-content">
+
+            <p class="story-category" id="story-category">
+                Cthulhu Mythos
+            </p>
+
+            <h1 id="story-title" class="story-title">
+                The Call of Cthulhu
+            </h1>
+
+            <div class="story-metadata">
+
+                <p>
+                    Written:
+                    <span id="story-year-written">1926</span>
+                </p>
+
+                <p>
+                    Published:
+                    <span id="story-year-published">1928</span>
+                </p>
+
+                <p>
+                    Type:
+                    <span id="story-type">Short Story</span>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="story-header-image">
+
+            <img
+                id="story-image"
+                src="images/the-call-of-cthulhu.webp"
+                alt="Illustration inspired by The Call of Cthulhu"
+                width="768"
+                height="512"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- STORY OVERVIEW -->
+
+    <section class="story-overview">
+
+        <h2>About This Story</h2>
+
+        <p id="story-description">
+            An investigation into mysterious cults,
+            ancient artifacts, and a terrifying cosmic
+            entity known as Cthulhu.
+        </p>
+
+    </section>
+
+
+    <!-- EPUB READER -->
+
+    <section class="story-reader" id="story-reader">
+
+        <div class="reader-header">
+
+            <h2>Read the Story</h2>
+
+            <p>
+                Enter the world of cosmic horror
+                and discover the unknown.
+            </p>
+
+        </div>
+
+        <div class="reader-container">
+
+            <!-- READER TOOLBAR -->
+
+            <div class="reader-toolbar">
+
+                <button
+                    type="button"
+                    id="previous-page"
+                    aria-label="Previous page">
+                    Previous
+                </button>
+
+                <span id="reader-progress" aria-live="polite">
+                    Ready to read
+                </span>
+
+                <button
+                    type="button"
+                    id="next-page"
+                    aria-label="Next page">
+                    Next
+                </button>
+
+            </div>
+
+            <!-- EPUB CONTENT -->
+
+            <div
+                id="epub-viewer"
+                aria-label="Electronic book reader">
+            </div>
+
+            <!-- READER OPTIONS -->
+
+            <div class="reader-options">
+
+                <button type="button" id="font-decrease">
+                    A-
+                </button>
+
+                <button type="button" id="font-increase">
+                    A+
+                </button>
+
+                <button type="button" id="reader-theme">
+                    Reading Theme
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="reader-download">
+
+            <a
+                id="download-epub"
+                href="books/the-call-of-cthulhu.epub"
+                download>
+                Download EPUB
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- RELATED CONTENT -->
+
+    <section class="story-related">
+
+        <h2>Explore the Mythos</h2>
+
+        <p>
+            Discover the characters, creatures,
+            and locations connected to this story.
+        </p>
+
+        <div class="related-container">
+
+            <section class="related-characters">
+
+                <h3>Characters</h3>
+
+                <div id="related-characters-container">
+                    <!-- Dynamic content -->
+                </div>
+
+            </section>
+
+            <section class="related-creatures">
+
+                <h3>Creatures</h3>
+
+                <div id="related-creatures-container">
+                    <!-- Dynamic content -->
+                </div>
+
+            </section>
+
+            <section class="related-locations">
+
+                <h3>Locations</h3>
+
+                <div id="related-locations-container">
+                    <!-- Dynamic content -->
+                </div>
+
+            </section>
+
+        </div>
+
+    </section>
+
+
+    <!-- BACK TO LIBRARY -->
+
+    <nav class="story-navigation" aria-label="Story navigation">
+
+        <a href="all-stories.html" class="back-library">
+            Back to All Stories
+        </a>
+
+    </nav>
+
+</main>
+    <dialog></dialog>
+    <footer></footer>
+
+</body>
+
+</html>

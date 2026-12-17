@@ -324,13 +324,26 @@ header {
 .stories-library,
 .featured-stories,
 .featured-creature,
-.featured-location {
+.featured-location,
+.story-detail-page {
     text-align: center;
     margin-top: 2%
 }
+.story-detail-page{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.story-header{
+    margin-top: 100px;
+}
+.story-category{
+    text-align: left;
+    margin-left: 50px;
+}
 
 .featured-stories,
-.featured-location {
+.featured-location,
+ {
     margin-top: 200px;
 }
 
@@ -527,6 +540,434 @@ header {
     outline: 2px solid #E5AC50;
     outline-offset: 4px;
 }
+
+/* ==========================================
+   STORY DETAIL PAGE - MOBILE FIRST
+   ========================================== */
+
+.story-detail-page {
+    --story-bg: #0B0B0D;
+    --story-surface: #141414;
+    --story-gold: #C47E1E;
+    --story-gold-light: #E5AC50;
+    --story-text: #DDDDDD;
+    --story-muted: #AAAAAA;
+
+    background-color: var(--story-bg);
+    color: var(--story-text);
+
+    min-height: 100vh;
+    padding-bottom: 4rem;
+}
+
+/* ==========================================
+   STORY HEADER
+   ========================================== */
+
+.story-header {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    padding: 3rem 1.5rem;
+
+    background: linear-gradient(
+        180deg,
+        #171719 0%,
+        #0B0B0D 100%
+    );
+}
+
+.story-header-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.story-category {
+    font-family: "Cinzel", serif;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: var(--story-gold);
+
+    margin-bottom: 1rem;
+}
+
+.story-header h1 {
+    font-family: "Cinzel", serif;
+    font-size: clamp(2rem, 7vw, 3rem);
+    font-weight: 600;
+    line-height: 1.3;
+
+    color: var(--story-gold-light);
+
+    margin: 0 0 2rem;
+}
+
+/* STORY METADATA */
+
+.story-metadata {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.story-metadata p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.2rem;
+
+    color: var(--story-muted);
+
+    margin: 0;
+}
+
+.story-metadata span {
+    color: var(--story-gold-light);
+}
+
+/* STORY IMAGE */
+
+.story-header-image {
+    width: 100%;
+    overflow: hidden;
+
+    border: 1px solid var(--story-gold);
+    border-radius: 6px;
+
+    box-shadow:
+        0 0 15px rgba(196, 126, 30, 0.15);
+}
+
+.story-header-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+/* ==========================================
+   STORY OVERVIEW
+   ========================================== */
+
+.story-overview {
+    max-width: 1000px;
+
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+
+    text-align: center;
+}
+
+.story-overview h2 {
+    font-family: "Cinzel", serif;
+    font-size: 1.6rem;
+
+    color: var(--story-gold);
+
+    margin-bottom: 1.5rem;
+}
+
+.story-overview p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.4rem;
+    line-height: 1.7;
+
+    color: var(--story-text);
+}
+
+/* ==========================================
+   EPUB READER SECTION
+   ========================================== */
+
+.story-reader {
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: 3rem 1rem;
+}
+
+.reader-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.reader-header h2 {
+    font-family: "Cinzel", serif;
+    font-size: 1.7rem;
+
+    color: var(--story-gold);
+
+    margin-bottom: 1rem;
+}
+
+.reader-header p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.3rem;
+
+    color: var(--story-muted);
+}
+
+/* READER CONTAINER */
+
+.reader-container {
+    background-color: var(--story-surface);
+
+    border: 1px solid var(--story-gold);
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 0 20px rgba(196, 126, 30, 0.1);
+}
+
+/* READER TOOLBAR */
+
+.reader-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 0.75rem;
+    padding: 1rem;
+
+    background-color: #1C1C1E;
+    border-bottom: 1px solid #4A351C;
+}
+
+.reader-toolbar button,
+.reader-options button {
+    font-family: "Cinzel", serif;
+    font-size: 0.75rem;
+
+    color: var(--story-gold-light);
+    background-color: transparent;
+
+    border: 1px solid var(--story-gold);
+    border-radius: 4px;
+
+    padding: 0.7rem 1rem;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.reader-toolbar button:hover,
+.reader-options button:hover {
+    background-color: var(--story-gold);
+    color: #0B0B0D;
+}
+
+.reader-toolbar button:focus-visible,
+.reader-options button:focus-visible {
+    outline: 2px solid var(--story-gold-light);
+    outline-offset: 3px;
+}
+
+#reader-progress {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.1rem;
+
+    color: var(--story-muted);
+    text-align: center;
+}
+
+/* EPUB VIEWER */
+
+#epub-viewer {
+    width: 100%;
+    height: 500px;
+
+    background-color: #F1E8D5;
+    color: #252018;
+
+    overflow: hidden;
+}
+
+/* READER OPTIONS */
+
+.reader-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 1rem;
+    padding: 1.2rem;
+
+    background-color: #1C1C1E;
+    border-top: 1px solid #4A351C;
+}
+
+/* DOWNLOAD BUTTON */
+
+.reader-download {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 2rem;
+}
+
+#download-epub {
+    display: inline-block;
+
+    padding: 0.9rem 2rem;
+
+    font-family: "Cinzel", serif;
+    font-size: 0.9rem;
+
+    color: var(--story-gold-light);
+    text-decoration: none;
+
+    border: 1px solid var(--story-gold);
+    border-radius: 4px;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+#download-epub:hover {
+    background-color: var(--story-gold);
+    color: #0B0B0D;
+}
+
+/* ==========================================
+   RELATED CONTENT
+   ========================================== */
+
+.story-related {
+    max-width: 1200px;
+
+    margin: 3rem auto;
+    padding: 3rem 1.5rem;
+
+    border-top: 1px solid #4A351C;
+}
+
+.story-related > h2 {
+    font-family: "Cinzel", serif;
+    font-size: 1.7rem;
+
+    color: var(--story-gold);
+
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.story-related > p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.3rem;
+
+    color: var(--story-muted);
+
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* RELATED GRID */
+
+.related-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+/* RELATED CARDS */
+
+.related-characters,
+.related-creatures,
+.related-locations {
+    background-color: var(--story-surface);
+
+    border: 1px solid #4A351C;
+    border-radius: 6px;
+
+    padding: 2rem;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.related-characters h3,
+.related-creatures h3,
+.related-locations h3 {
+    font-family: "Cinzel", serif;
+    font-size: 1.2rem;
+
+    color: var(--story-gold-light);
+
+    margin: 0 0 1.5rem;
+}
+
+.related-characters:hover,
+.related-creatures:hover,
+.related-locations:hover {
+    border-color: var(--story-gold);
+
+    box-shadow:
+        0 0 15px rgba(196, 126, 30, 0.2);
+}
+
+/* ==========================================
+   BACK TO LIBRARY
+   ========================================== */
+
+.story-navigation {
+    display: flex;
+    justify-content: center;
+
+    padding: 2rem 1.5rem;
+}
+
+.back-library {
+    display: inline-block;
+
+    font-family: "Cinzel", serif;
+    font-size: 0.85rem;
+
+    color: var(--story-gold-light);
+
+    text-decoration: none;
+
+    border-bottom: 1px solid var(--story-gold);
+
+    padding-bottom: 0.5rem;
+
+    transition: color 0.3s ease;
+}
+
+.back-library:hover {
+    color: #FFFFFF;
+}
+
+/* ACCESSIBILITY */
+
+.story-detail-page a:focus-visible {
+    outline: 2px solid var(--story-gold-light);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .story-detail-page *,
+    .story-detail-page *::before,
+    .story-detail-page *::after {
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
+        animation-iteration-count: 1;
+    }
+
+}
+
 
 /* ==========================
    RESET

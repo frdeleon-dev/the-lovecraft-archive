@@ -1,5 +1,5 @@
 // Get stories from JSON
-async function getStories() {
+export async function getStories() {
 
     try {
 

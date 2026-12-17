@@ -63,7 +63,7 @@
         opacity: 1;
         visibility: visible;
 
-       /* background-color: var(--color-nav-back);*/
+        /* background-color: var(--color-nav-back);*/
     }
 
     .nav-list>li:nth-child(4):hover>.sub-menu,
@@ -113,25 +113,27 @@
     .nav-list>li>.nav-link.active::after {
         transform: translateX(-50%) scaleX(1);
     }
-    .logo-container{
+
+    .logo-container {
         position: relative;
     }
-        .logo-container img{
-            position: absolute;
-            top: -25px;
-            left: 45px;
-        }
+
+    .logo-container img {
+        position: absolute;
+        top: -25px;
+        left: 45px;
+    }
 
     /* ==========================
        HERO
     ========================== */
 
     .hero-image::before {
- 
-    
-    top: -40px;
 
-}
+
+        top: -40px;
+
+    }
 
     .hero-text {
         align-items: flex-start;
@@ -142,16 +144,206 @@
 
         padding-left: 5vw;
     }
+
     /*ALL STORIES PAGE*/
-#all-stories-container,
-#featured-stories-container {
+    #all-stories-container,
+    #featured-stories-container {
         grid-template-columns: repeat(2, 1fr);
     }
-        .featured-creatures-container {
-            height: 500px;
-            display: grid;
-            grid-template-columns: 3fr 1fr;
-        }
+
+    .featured-creatures-container {
+        height: 500px;
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+    }
+
+    /* STORY HEADER */
+
+    .story-header {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+
+        gap: 3rem;
+
+        padding: 4rem 3rem;
+    }
+
+    .story-header h1 {
+        font-size: clamp(2.5rem, 4vw, 3.5rem);
+    }
+
+    .story-header-image {
+        max-width: 600px;
+    }
+
+    /* STORY OVERVIEW */
+
+    .story-overview {
+        padding: 4rem 3rem;
+    }
+
+    .story-overview h2 {
+        font-size: 2rem;
+    }
+
+    .story-overview p {
+        font-size: 1.6rem;
+    }
+
+    /* EPUB READER */
+
+    .story-reader {
+        padding: 4rem 3rem;
+    }
+
+    .reader-header h2 {
+        font-size: 2rem;
+    }
+
+    #epub-viewer {
+        height: 650px;
+    }
+
+    .reader-toolbar {
+        padding: 1.5rem 2rem;
+    }
+
+    .reader-options {
+        padding: 1.5rem;
+    }
+
+    /* RELATED CONTENT */
+
+    .story-related {
+        padding: 4rem 3rem;
+    }
+
+    .related-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+}
+
+
+/* ==========================================
+   STORY DETAIL PAGE - DESKTOP
+   ========================================== */
+
+@media (min-width: 1024px) {
+
+    /* STORY HEADER */
+
+    .story-header {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 5rem;
+
+        padding: 5rem max(3rem,
+                calc((100% - 1300px) / 2));
+    }
+
+    .story-header h1 {
+        font-size: clamp(3rem, 4vw, 4.5rem);
+    }
+
+    .story-category {
+        font-size: 0.9rem;
+        letter-spacing: 3px;
+    }
+
+    .story-metadata {
+        gap: 2rem;
+    }
+
+    .story-metadata p {
+        font-size: 1.4rem;
+    }
+
+    /* STORY IMAGE */
+
+    .story-header-image {
+        justify-self: end;
+
+        transition:
+            box-shadow 0.4s ease,
+            transform 0.4s ease;
+    }
+
+    .story-header-image:hover {
+        transform: translateY(-5px);
+
+        box-shadow:
+            0 0 10px rgba(196, 126, 30, 0.4),
+            0 0 30px rgba(196, 126, 30, 0.2);
+    }
+
+    /* STORY OVERVIEW */
+
+    .story-overview {
+        padding: 5rem 2rem;
+    }
+
+    .story-overview h2 {
+        font-size: 2.2rem;
+    }
+
+    .story-overview p {
+        font-size: 1.7rem;
+    }
+
+    /* EPUB READER */
+
+    .story-reader {
+        padding: 5rem 2rem;
+    }
+
+    .reader-header h2 {
+        font-size: 2.2rem;
+    }
+
+    #epub-viewer {
+        height: 750px;
+    }
+
+    .reader-toolbar {
+        justify-content: space-between;
+    }
+
+    .reader-toolbar button,
+    .reader-options button {
+        font-size: 0.85rem;
+    }
+
+    /* RELATED CONTENT */
+
+    .story-related {
+        padding: 5rem 2rem;
+    }
+
+    .story-related>h2 {
+        font-size: 2.2rem;
+    }
+
+    .related-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    .related-characters,
+    .related-creatures,
+    .related-locations {
+        padding: 2.5rem;
+    }
+
+    /* BACK TO LIBRARY */
+
+    .story-navigation {
+        padding: 3rem;
+    }
+
+
 }
 
 
@@ -162,6 +354,9 @@
     #featured-stories-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+
+
+
 
 }
 
@@ -175,9 +370,10 @@
     main {
     width: 1200px;
     }*/
-    /*===================
+/*===================
     Menu
-    ====================*//*
+    ====================*/
+/*
     .button-menu {
         display: none;
     }
@@ -210,7 +406,8 @@
         min-width: 220px;
         padding: 0;
         margin: 0;
-        /*background-color: rgb(185, 185, 185);*//*
+        /*background-color: rgb(185, 185, 185);*/
+/*
         border-radius: 0 0 5px 5px;
         opacity: 0;
         visibility: hidden;
@@ -256,7 +453,8 @@
         text-underline-offset: 0.6rem;
     }
 
-    /* Línea decorativa *//*
+    /* Línea decorativa */
+/*
     .nav-list>li>.nav-link::after {
         content: "";
         position: absolute;
