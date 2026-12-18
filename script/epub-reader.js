@@ -43,19 +43,43 @@ export async function initializeEpubReader(epubPath) {
 
     // Register reading themes
 
-    rendition.themes.register('light', {
-        body: {
-            background: '#F1E8D5',
-            color: '#252018'
-        }
-    });
+    //rendition.themes.register('light', {
+    //    body: {
+    //       background: '#F1E8D5',
+    //        color: '#252018'
+    //    }
+    //});
 
-    rendition.themes.register('dark', {
-        body: {
-            background: '#141414',
-            color: '#DDDDDD'
-        }
-    });
+    //rendition.themes.register('dark', {
+    //    body: {
+    //        background: '#141414',
+    //        color: '#DDDDDD'
+    //    }
+    //});
+
+    // Register reading themes
+
+rendition.themes.register('light', {
+    'html': {
+        'background-color': '#F1E8D5 !important',
+        'color': '#252018 !important'
+    },
+    'body': {
+        'background-color': '#F1E8D5 !important',
+        'color': '#252018 !important'
+    }
+});
+
+rendition.themes.register('dark', {
+    'html': {
+        'background-color': '#141414 !important',
+        'color': '#DDDDDD !important'
+    },
+    'body': {
+        'background-color': '#141414 !important',
+        'color': '#DDDDDD !important'
+    }
+});
 
 
     // Set default theme
@@ -134,17 +158,40 @@ export async function initializeEpubReader(epubPath) {
 
     // Change reading theme
 
-    themeButton.addEventListener('click', () => {
+    //themeButton.addEventListener('click', () => {
 
-        currentTheme =
-            currentTheme === 'light' ? 'dark' : 'light';
+      //  currentTheme =
+      //      currentTheme === 'light' ? 'dark' : 'light';
 
-        rendition.themes.select(currentTheme);
+      //  rendition.themes.select(currentTheme);
 
-        viewer.style.backgroundColor =
-            currentTheme === 'dark' ? '#141414' : '#F1E8D5';
+       // viewer.style.backgroundColor =
+        //    currentTheme === 'dark' ? '#141414' : '#F1E8D5';
 
-    });
+    //});
+
+    // Change reading theme
+
+themeButton.addEventListener('click', () => {
+
+    if (currentTheme === 'light') {
+
+        currentTheme = 'dark';
+
+    } else {
+
+        currentTheme = 'light';
+
+    }
+
+    rendition.themes.select(currentTheme);
+
+    viewer.style.backgroundColor =
+        currentTheme === 'dark' ? '#141414' : '#F1E8D5';
+
+    console.log('Current theme:', currentTheme);
+
+});
 
 
     // Update reading progress

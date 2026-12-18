@@ -53,8 +53,10 @@ export async function initializeStoryDetail() {
     document.querySelector('#story-title').textContent =
         selectedStory.title;
 
-    document.querySelector('#story-category').textContent =
-        selectedStory.category;
+    /*document.querySelector('#story-category').textContent =
+        selectedStory.category;*/
+        document.querySelector('#story-category').textContent =
+    selectedStory.categories.join(' · ');
 
     document.querySelector('#story-year-written').textContent =
         selectedStory.yearWritten;

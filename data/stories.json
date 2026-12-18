@@ -2,6 +2,10 @@
     {
         "id": "the-call-of-cthulhu",
         "title": "The Call of Cthulhu",
+        "categories": [
+            "Cthulhu Mythos",
+            "Cosmic Horror"
+        ],
         "yearWritten": 1926,
         "yearPublished": 1928,
         "category": "Cthulhu Mythos",
@@ -14,6 +18,10 @@
     {
         "id": "at-the-mountains-of-madness",
         "title": "At the Mountains of Madness",
+        "categories": [
+            "Cthulhu Mythos",
+            "Cosmic Horror"
+        ],
         "yearWritten": 1931,
         "yearPublished": 1936,
         "category": "Cthulhu Mythos",
@@ -25,6 +33,10 @@
     {
         "id": "the-shadow-over-innsmouth",
         "title": "The Shadow over Innsmouth",
+        "categories": [
+            "Cthulhu Mythos",
+            "Cosmic Horror"
+        ],
         "yearWritten": 1931,
         "yearPublished": 1936,
         "category": "Cthulhu Mythos",
@@ -36,6 +48,10 @@
     {
         "id": "the-dunwich-horror",
         "title": "The Dunwich Horror",
+        "categories": [
+            "Cthulhu Mythos",
+            "Cosmic Horror"
+        ],
         "yearWritten": 1928,
         "yearPublished": 1929,
         "category": "Cthulhu Mythos",
@@ -47,6 +63,9 @@
     {
         "id": "the-colour-out-of-space",
         "title": "The Colour Out of Space",
+        "categories": [
+            "Cosmic Horror"
+        ],
         "yearWritten": 1927,
         "yearPublished": 1927,
         "category": "Cosmic Horror",
@@ -58,6 +77,10 @@
     {
         "id": "the-dream-quest-of-unknown-kadath",
         "title": "The Dream-Quest of Unknown Kadath",
+        "categories": [
+            "Dream Cycle",
+            "Cthulhu Mythos"
+        ],
         "yearWritten": 1927,
         "yearPublished": 1943,
         "category": "Dream Cycle",
@@ -69,6 +92,10 @@
     {
         "id": "the-whisperer-in-darkness",
         "title": "The Whisperer in Darkness",
+        "categories": [
+            "Cthulhu Mythos",
+            "Cosmic Horror"
+        ],
         "yearWritten": 1930,
         "yearPublished": 1931,
         "category": "Cthulhu Mythos",
@@ -80,6 +107,10 @@
     {
         "id": "the-shadow-out-of-time",
         "title": "The Shadow Out of Time",
+        "categories": [
+            "Cosmic Horror",
+            "Cthulhu Mythos"
+        ],
         "yearWritten": 1935,
         "yearPublished": 1936,
         "category": "Cosmic Horror",

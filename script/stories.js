@@ -80,11 +80,22 @@ export async function initializeStories() {
     const allStoriesContainer =
         document.querySelector('#all-stories-container');
 
+    const categoryFilter =
+        document.querySelector('#category-filter');
+
+
+    // Check if story containers exist
+
     if (!featuredContainer && !allStoriesContainer) {
         return;
     }
 
+    // Load stories from JSON
+
     const stories = await getStories();
+
+
+    // Display featured stories
 
     if (featuredContainer) {
 
@@ -96,9 +107,43 @@ export async function initializeStories() {
 
     }
 
+
+    // Display all stories
+
     if (allStoriesContainer) {
 
         displayStories(stories, allStoriesContainer);
+
+
+        // Filter stories by category
+
+        if (categoryFilter) {
+
+            categoryFilter.addEventListener('change', () => {
+
+                const selectedCategory = categoryFilter.value;
+
+                let filteredStories;
+
+
+                if (selectedCategory === 'all') {
+
+                    filteredStories = stories;
+
+                } else {
+
+                    filteredStories = stories.filter(story =>
+                        story.categories.includes(selectedCategory)
+                    );
+
+                }
+
+
+                displayStories(filteredStories, allStoriesContainer);
+
+            });
+
+        }
 
     }
 
